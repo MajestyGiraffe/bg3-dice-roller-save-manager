@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://majestygiraffe.github.io/bg3-dice-roller-save-manager/sitemap.xml
